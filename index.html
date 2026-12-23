@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahith Sri Krishna | AI and Python portfolio</title>
+  <meta name="description" content="Computer Science student in Hyderabad building AI agents and RAG pipelines with Python, n8n and Google Gemini.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="name" href="#top">Sahith Sri Krishna</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="intro">
+        <h1>I build AI agents and RAG pipelines.</h1>
+        <p>I'm Sahith, a Computer Science and Engineering student in Hyderabad. I work mainly in Python, with n8n and Google Gemini for AI automation.</p>
+        <div class="actions">
+          <a class="button" href="#projects">See my projects</a>
+          <a class="button quiet" href="Sahith_Sri_Krishna_Resume.docx" download>Download resume</a>
+        </div>
+      </div>
+
+      <figure class="pipeline">
+        <figcaption>
+          <span>How my document ingestion pipeline works</span>
+          <button type="button" id="run" hidden>Run again</button>
+        </figcaption>
+        <ol class="nodes">
+          <li><strong>Google Drive</strong><span>Downloads the file</span></li>
+          <li><strong>Text splitter</strong><span>Splits it recursively</span></li>
+          <li><strong>Gemini</strong><span>Creates embeddings</span></li>
+          <li><strong>Supabase</strong><span>Stores the vectors</span></li>
+        </ol>
+        <div class="chunks" id="chunks" aria-hidden="true"></div>
+        <p class="count"><output id="count">161</output> document chunks stored for retrieval</p>
+      </figure>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <div>
+          <h3>AI Agent Chat Assistant</h3>
+          <p class="stack">n8n, Google Gemini, Gmail, Google Calendar</p>
+        </div>
+        <ul>
+          <li>Built a chat-triggered AI agent in n8n using Google Gemini, with memory to retain conversation context.</li>
+          <li>Integrated Gmail and Google Calendar as agent tools for sending emails and creating events from chat.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>RAG Document Ingestion Pipeline</h3>
+          <p class="stack">n8n, Supabase, Gemini Embeddings, Google Drive</p>
+        </div>
+        <ul>
+          <li>Automated file download from Google Drive, recursive text splitting and Gemini embedding generation.</li>
+          <li>Stored 161 document chunks in a Supabase vector store for retrieval-augmented generation.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>A Data-Driven Approach to Travel Itinerary Planning</h3>
+          <p class="stack">Python, Django, MySQL, Machine Learning</p>
+        </div>
+        <ul>
+          <li>Developed a centralized platform for travel planning, hotel, transportation and booking management.</li>
+          <li>Applied Machine Learning for personalized recommendations and for route and budget optimization.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section tinted" id="skills">
+      <h2>Skills</h2>
+      <dl class="rows">
+        <div><dt>Programming languages</dt><dd>Python, Java (Core Java, Java 8+, OOP), SQL</dd></div>
+        <div><dt>AI automation</dt><dd>AI agents, RAG, Google Gemini API, vector embeddings, Supabase</dd></div>
+        <div><dt>Libraries and frameworks</dt><dd>NumPy, Pandas, Streamlit</dd></div>
+        <div><dt>Databases</dt><dd>MySQL, MongoDB</dd></div>
+        <div><dt>Developer tools</dt><dd>Visual Studio Code, Jupyter Notebook, n8n</dd></div>
+        <div><dt>Core concepts</dt><dd>Data structures and algorithms, object-oriented programming, Machine Learning, Generative AI</dd></div>
+      </dl>
+    </section>
+
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">Expected May 2028</p>
+          <h3>B.Tech in Computer Science and Engineering</h3>
+          <p>Marri Laxman Reddy Institute of Technology and Management, Hyderabad</p>
+          <p class="score">CGPA 7.73 / 10</p>
+        </li>
+        <li>
+          <p class="when">June 2022 to May 2024</p>
+          <h3>Intermediate (MPC)</h3>
+          <p>SR Junior College, Karimnagar</p>
+          <p class="score">CGPA 6.94 / 10</p>
+        </li>
+        <li>
+          <p class="when">May 2022</p>
+          <h3>Secondary School</h3>
+          <p>Srinidhi High School, Jagtial</p>
+          <p class="score">CGPA 9.3</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section tinted" id="certifications">
+      <h2>Certifications</h2>
+      <ul class="certs">
+        <li><h3>Python Full Stack Development Internship</h3><p>AICTE EduSkills, 10 weeks. Python and web development.</p></li>
+        <li><h3>AWS Academy Graduate: Machine Learning Foundations</h3><p>AWS Academy, 20 hours, 2026.</p></li>
+        <li><h3>AWS Academy Graduate: Cloud Foundations</h3><p>AWS Academy, 20 hours, 2026.</p></li>
+        <li><h3>Java (Basic)</h3><p>HackerRank. Java programming, object-oriented programming and problem solving.</p></li>
+      </ul>
+    </section>
+
+    <section class="section about" id="about">
+      <h2>About me</h2>
+      <div>
+        <p>I enjoy applying problem-solving and AI/ML skills to build intelligent applications. My projects have given me hands-on experience with Python, data handling and application development, and my certification work has strengthened my Java, OOP and problem-solving skills.</p>
+        <p>I speak Telugu (native) and English (professional working proficiency).</p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2>Get in touch</h2>
+      <a class="email" href="mailto:sahithsrikrishna@gmail.com">sahithsrikrishna@gmail.com</a>
+      <ul>
+        <li><a href="tel:+918919294221">+91 89192 94221</a></li>
+        <li><a href="https://www.linkedin.com/in/sahith-sri-krishna-066337359" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://leetcode.com/u/Sahith_Sri_Krishna123/" target="_blank" rel="noopener">LeetCode</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sahith Sri Krishna, Hyderabad</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
